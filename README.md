@@ -28,6 +28,14 @@ Drop-in TypeScript, Python, and Next.js / Vercel AI SDK templates for moving pro
 | `examples/langchain-pydantic-media-agent.py` | Python LangChain / PydanticAI agent with `$0` batch cost quoting (`estimate_batch`) |
 | `examples/n8n-spend-capped-batch-workflow.json` | Importable n8n workflow JSON (`estimate_only` dry-run -> `max_total_cents` batch execute) |
 
+## Non-ChatGPT Assistants, Grok & Multi-Model Switchers
+
+- **Grok, Grok Bot & xAI SDK:** https://genmagic.co/grok (Grok Imagine Video 1.5, Grok Imagine Image 2.0, Veo 3.1, Seedance 2.6, Kling 4.5, Wan 3.0 via Remote MCP or 1-line OpenAI SDK `base_url` swap)
+- **Claude, Gemini, Perplexity, Cline & Windsurf MCP:** https://genmagic.co/claude | https://genmagic.co/gemini | https://genmagic.co/perplexity | https://genmagic.co/cline | https://genmagic.co/windsurf
+- **Multi-Model Creative Studio Switcher (replace stacked subscriptions):** https://genmagic.co/multi-model-studio
+- **No-Code AI Workflows (n8n, Make, Zapier):** https://genmagic.co/no-code-ai-workflows
+- **Compact Machine-Readable Pricing Brief (CC BY 4.0, <10 KB):** https://genmagic.co/media-api-brief.json | https://genmagic.co/media-api-brief.md
+
 ## License
 
 MIT
