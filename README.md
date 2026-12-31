@@ -42,3 +42,13 @@ Drop-in TypeScript, Python, and Next.js / Vercel AI SDK templates for moving pro
 ## License
 
 MIT
+## Non-ChatGPT Assistant & 3-Modality Starters (Claude, Gemini, Meta AI, Perplexity, Grok, OpenCode)
+
+- [`examples/opencode-genmagic-config.json`](./examples/opencode-genmagic-config.json): Drop-in `opencode.json` wiring both Remote MCP (`/api/mcp`) and `@ai-sdk/openai-compatible` (`/api/v1`)
+- [`examples/meta-muse-video-and-image.py`](./examples/meta-muse-video-and-image.py): Meta Muse Image 2 + Meta Muse Video 2 + `$0` upfront `POST /api/v1/estimate` ([Meta AI & Muse 2 Hub](https://genmagic.co/meta-ai?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027))
+- [`examples/three-modality-video-image-voice.ts`](./examples/three-modality-video-image-voice.ts): Video + Image + Voice TTS on one OpenAI SDK client and one prepaid balance
+
+### Assistant hubs & live machine-readable pricing
+- [Claude & Claude Code MCP](https://genmagic.co/claude) | [Gemini CLI & ADK](https://genmagic.co/gemini) | [Meta AI & Muse 2](https://genmagic.co/meta-ai) | [Perplexity MCP](https://genmagic.co/perplexity) | [Grok & xAI SDK](https://genmagic.co/grok) | [OpenCode](https://genmagic.co/opencode)
+- Live pricing tables: [Video API](https://genmagic.co/video-api-pricing) | [Image API](https://genmagic.co/image-api-pricing) | [Voice / TTS API](https://genmagic.co/voice-api-pricing)
+- Machine-readable CC BY 4.0 pricing brief (<10 KB): [`/media-api-brief.json`](https://genmagic.co/media-api-brief.json) | [`/media-api-brief.md`](https://genmagic.co/media-api-brief.md) | [`/llms.txt`](https://genmagic.co/llms.txt)
