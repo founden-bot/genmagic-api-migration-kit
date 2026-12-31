@@ -24,6 +24,9 @@ Drop-in TypeScript, Python, and Next.js / Vercel AI SDK templates for moving pro
 | `examples/from-fal-to-genmagic.ts` | `@fal-ai/client` video & image calls with `$0` dry-run estimate + `max_cost_cents` |
 | `examples/from-replicate-openai-sdk.py` | `replicate.run` / `openai` calls via 2-line `base_url` swap + `estimate_batch` |
 | `examples/vercel-ai-sdk-nextjs-route.ts` | Multi-vendor Next.js route handlers consolidated onto `genmagic-ai-provider` |
+| `examples/from-runway-to-genmagic.ts` | `@runwayml/sdk` image-to-video + native Continue/Prepend Extend on `POST /api/v1/videos/extend` |
+| `examples/langchain-pydantic-media-agent.py` | Python LangChain / PydanticAI agent with `$0` batch cost quoting (`estimate_batch`) |
+| `examples/n8n-spend-capped-batch-workflow.json` | Importable n8n workflow JSON (`estimate_only` dry-run -> `max_total_cents` batch execute) |
 
 ## License
 
