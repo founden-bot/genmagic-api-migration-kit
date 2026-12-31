@@ -31,7 +31,7 @@ def quote_zero_cost(model: str, count: int = 1) -> dict:
 
 def main() -> None:
     # 1. Pre-flight $0 quote
-    quote = quote_zero_cost("xai/grok-imagine-video-1.5", count=10)
+    quote = quote_zero_cost("x-ai/grok-imagine-video-1.5", count=10)
     print("Pre-flight quote (10 clips):", json.dumps(quote, indent=2))
 
     # 2. Drop-in OpenAI / xAI client pointing at GenMagic
@@ -46,14 +46,14 @@ def main() -> None:
 
     # Generate an image with Grok Imagine Image 2.0 (or swap to google/gemini-nano-banana-2.1)
     image = client.images.generate(
-        model="xai/grok-imagine-image-2.0",
+        model="x-ai/grok-imagine-image-2.0",
         prompt="Minimal matte titanium espresso grinder on warm limestone, crisp studio key light",
     )
     print("Image URL:", image.data[0].url)
 
     # Generate a clip with Grok Imagine Video 1.5 (or swap to google/veo-3.1-lite / bytedance/seedance-2.6-flash)
     video = client.videos.create_and_poll(
-        model="xai/grok-imagine-video-1.5",
+        model="x-ai/grok-imagine-video-1.5",
         prompt="Smooth macro camera orbit around a matte titanium espresso grinder as fresh grounds fall",
         seconds="5",
         size="1280x720",
