@@ -15,6 +15,7 @@ Drop-in TypeScript, Python, and Next.js / Vercel AI SDK templates for moving pro
 - [Vercel AI SDK Provider (genmagic-ai-provider@0.3.1)](https://genmagic.co/vercel-ai-sdk?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)
 - [Python SDK (genmagic==0.9.1) & 8 PyPI Agent Frameworks](https://genmagic.co/python-sdk?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)
 - [Production Video API (Omni audio/ref-video + Native Extend + Batches)](https://genmagic.co/production-video-api?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)
+- [Q1 2027 AI Video & Image API Budget & Migration Guide](https://genmagic.co/blog/q1-2027-ai-video-image-api-budget-migration-guide?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)
 - [Free API Key ($0.50 starter credit, no card)](https://genmagic.co/get-api-key?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)
 
 ## Included migration scripts
@@ -27,6 +28,8 @@ Drop-in TypeScript, Python, and Next.js / Vercel AI SDK templates for moving pro
 | `examples/from-runway-to-genmagic.ts` | `@runwayml/sdk` image-to-video + native Continue/Prepend Extend on `POST /api/v1/videos/extend` |
 | `examples/langchain-pydantic-media-agent.py` | Python LangChain / PydanticAI agent with `$0` batch cost quoting (`estimate_batch`) |
 | `examples/n8n-spend-capped-batch-workflow.json` | Importable n8n workflow JSON (`estimate_only` dry-run -> `max_total_cents` batch execute) |
+| `examples/from-xai-grok-to-genmagic.py` | xAI / OpenAI SDK swap for Grok Imagine Video 1.5 & Image 2.0 with `$0` pre-flight quote |
+| `examples/q1-2027-multi-model-budget-estimator.mjs` | Zero-dep Node 20+ CLI reading live `/media-api-brief.json` to size Q1 2027 packs ($5-$1,000) |
 
 ## Non-ChatGPT Assistants, Grok & Multi-Model Switchers
 
