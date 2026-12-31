@@ -1,2 +1,30 @@
-# genmagic-api-migration-kit
-Drop-in TypeScript, Python, and Vercel AI SDK migration templates from fal.ai, Replicate, Runway, OpenAI Sora/DALL-E, Kie.ai, and HeyGen to GenMagic unified API.
+# GenMagic API Migration Kit (fal.ai, Replicate, Runway, OpenAI, Kie.ai, HeyGen)
+
+Drop-in TypeScript, Python, and Next.js / Vercel AI SDK templates for moving production AI video, image, SVG, voice, and music pipelines onto **one OpenAI-compatible API key** and **one prepaid USD balance** ([genmagic.co/migrate](https://genmagic.co/migrate?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)).
+
+## Why engineering teams consolidate here
+
+- **One schema for 460+ live models:** Meta Muse Video 2, ByteDance Seedance 2.6 Flash/Pro, Kling 4.5 Preview, Google Veo 3.1 Lite, Alibaba Wan 3.0 & HappyWan, Nano Banana 3, GPT Image 2.6, FLUX 3.1, Recraft V4.1 Vector SVG, Remove Background, and Lyria 4.
+- **Deterministic USD pricing, $0 upfront estimates:** Quote single runs via `POST /api/v1/estimate` or up to 100-clip batches via `estimate_only: true` before spending a cent. Failed renders cost $0.
+- **Production spend guards:** `max_cost_cents`, `max_total_cents`, `Idempotency-Key`, `X-GenMagic-Fallback-Model: auto`, signed Standard Webhooks, and optional Auto Top-Up with a hard monthly cap.
+- **Volume credits & team budgets:** Prepaid packs ($50 to $1,000, valid 12 months) automatically unlock up to **2,000 req/min**, instant Stripe VAT/tax-ID invoices, and up to **25 free team seats**: [Volume AI Credits & Q1 Calculator](https://genmagic.co/volume-credits?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027).
+
+## Interactive guides & SDK docs
+
+- [Interactive Before/After API Migration Workbench](https://genmagic.co/migrate?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027) (fal.ai, Replicate, Runway, OpenAI, Kie.ai, HeyGen)
+- [Vercel AI SDK Provider (genmagic-ai-provider@0.3.1)](https://genmagic.co/vercel-ai-sdk?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)
+- [Python SDK (genmagic==0.9.1) & 8 PyPI Agent Frameworks](https://genmagic.co/python-sdk?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)
+- [Production Video API (Omni audio/ref-video + Native Extend + Batches)](https://genmagic.co/production-video-api?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)
+- [Free API Key ($0.50 starter credit, no card)](https://genmagic.co/get-api-key?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)
+
+## Included migration scripts
+
+| File | What it replaces |
+| --- | --- |
+| `examples/from-fal-to-genmagic.ts` | `@fal-ai/client` video & image calls with `$0` dry-run estimate + `max_cost_cents` |
+| `examples/from-replicate-openai-sdk.py` | `replicate.run` / `openai` calls via 2-line `base_url` swap + `estimate_batch` |
+| `examples/vercel-ai-sdk-nextjs-route.ts` | Multi-vendor Next.js route handlers consolidated onto `genmagic-ai-provider` |
+
+## License
+
+MIT
