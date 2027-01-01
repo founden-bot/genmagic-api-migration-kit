@@ -1,0 +1,11 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "GenMagic API Migration Kit & Shopify CSV Video Batch CLI",
+  "description": "Drop-in TypeScript, Python, Vercel AI SDK migration templates (from fal.ai, Replicate, Runway, ElevenLabs) plus a zero-dependency Shopify CSV to spend-capped AI product video batch CLI on GenMagic.",
+  "folders": ["."],
+  "excludeFolders": ["node_modules", ".git"],
+  "rules": [
+    "Run free $0 dry-run quotes via POST https://genmagic.co/api/v1/estimate before running batches.",
+    "Use POST https://genmagic.co/api/v1/batches with max_total_cents to cap SKU batch spend and POST https://genmagic.co/api/v1/videos/join to stitch clips free."
+  ]
+}
