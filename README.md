@@ -20,6 +20,11 @@ Drop-in TypeScript, Python, and Next.js / Vercel AI SDK templates for moving pro
 
 ## Included migration scripts
 
+### Production Multi-Clip Batch Runner (100 Items, Auto Top-Up & Multi-Provider Fallback)
+
+- [`examples/production-multi-clip-batch-with-fallback.py`](examples/production-multi-clip-batch-with-fallback.py): Zero-dependency Python 3.9+ script showing `GET /api/v1/usage` (1-click signed `auto_top_up_url`), upfront `POST /api/v1/batches` (`estimate_only: true`), parallel 8-concurrent batch runs up to 100 items on any paid credit pack from $5 (no subscription) with `Idempotency-Key` + `max_total_cents`, 1-click `pay_url` resume on `waiting_for_credit`, `$0` failed-clip protection with multi-vendor `suggested_alternatives`, and free MP4 stitching via `POST /api/v1/videos/join`.
+
+
 | File | What it replaces |
 | --- | --- |
 | `examples/from-fal-to-genmagic.ts` | `@fal-ai/client` video & image calls with `$0` dry-run estimate + `max_cost_cents` |
