@@ -2,6 +2,20 @@
 
 Drop-in TypeScript, Python, and Next.js / Vercel AI SDK templates for moving production AI video, image, SVG, voice, and music pipelines onto **one OpenAI-compatible API key** and **one prepaid USD balance** ([genmagic.co/migrate](https://genmagic.co/migrate?utm_source=github&utm_medium=readme&utm_campaign=api_migration_2027)).
 
+## Live Jan 2027 Pay-Per-Video Pricing Benchmark (Veo 3.1, Seedance 2.6, Wan 3.0, Kling 4.5, Muse Video 2)
+
+Compare exact per-second and per-clip pay-as-you-go rates with **no monthly subscription** ($5+ prepaid credit packs valid 12 months, $0 charged on failed clips) in [`pay-per-video-benchmark/`](./pay-per-video-benchmark/README.md), or run `node pay-per-video-benchmark/benchmark-rates.mjs` to pull live rates directly from `https://genmagic.co/api/v1/models`.
+
+| Model | Min Rate / sec | Sample Clip | Failed Clip |
+| :--- | ---: | ---: | ---: |
+| `bytedance/seedance-2.0-mini` | $0.0285/s (480p) | $0.14 (5s) | $0 |
+| `google/veo-3.1-lite` | $0.0450/s silent / $0.075/s audio | $0.18-$0.30 (4s) | $0 |
+| `alibaba/wan-3.0` & `meta/muse-video-2` | $0.0450/s | $0.23 (5s) | $0 |
+| `kwaivgi/kling-v4.5-preview` | $0.0743/s (480p) | $0.37 (5s) | $0 |
+| `bytedance/seedance-2.6-flash` | $0.0990/s (720p) | $0.49 (5s) | $0 |
+| `google/veo-3.1-fast` | $0.1200/s silent / $0.15/s audio | $0.48-$0.60 (4s) | $0 |
+
+
 ## Why engineering teams consolidate here
 
 - **One schema for 460+ live models:** Meta Muse Video 2, ByteDance Seedance 2.6 Flash/Pro, Kling 4.5 Preview, Google Veo 3.1 Lite, Alibaba Wan 3.0 & HappyWan, Nano Banana 3, GPT Image 2.6, FLUX 3.1, Recraft V4.1 Vector SVG, Remove Background, and Lyria 4.
