@@ -71,3 +71,9 @@ MIT
 - [Claude & Claude Code MCP](https://genmagic.co/claude) | [Gemini CLI & ADK](https://genmagic.co/gemini) | [Meta AI & Muse 2](https://genmagic.co/meta-ai) | [Perplexity MCP](https://genmagic.co/perplexity) | [Grok & xAI SDK](https://genmagic.co/grok) | [OpenCode](https://genmagic.co/opencode)
 - Live pricing tables: [Video API](https://genmagic.co/video-api-pricing) | [Image API](https://genmagic.co/image-api-pricing) | [Voice / TTS API](https://genmagic.co/voice-api-pricing)
 - Machine-readable CC BY 4.0 pricing brief (<10 KB): [`/media-api-brief.json`](https://genmagic.co/media-api-brief.json) | [`/media-api-brief.md`](https://genmagic.co/media-api-brief.md) | [`/llms.txt`](https://genmagic.co/llms.txt)
+
+## Live 2027 482-Model Pricing Dataset (`dataset-2027/`)
+
+- Machine-readable [CSV (`ai_media_and_llm_api_pricing_2027.csv`)](./dataset-2027/ai_media_and_llm_api_pricing_2027.csv) and [JSON (`ai_media_and_llm_api_pricing_2027.json`)](./dataset-2027/ai_media_and_llm_api_pricing_2027.json) exported live from [`https://genmagic.co/api/v1/models`](https://genmagic.co/api/v1/models) on 2 January 2027.
+- Runnable zero-dependency [Python live pricing benchmark (`benchmark_video_api_2027.py`)](./dataset-2027/benchmark_video_api_2027.py) across Veo 3.1, Seedance 2.6, Wan 3.0, Kling 4.5, Muse Video 2, Grok Imagine 1.5 Lite, and Nano Banana 3.
+- Remote MCP setup guides for non-ChatGPT workflows: [Claude](https://genmagic.co/claude) | [Gemini CLI & ADK](https://genmagic.co/gemini) | [Perplexity](https://genmagic.co/perplexity) | [Live Pricing Calculator](https://genmagic.co/video-api-pricing).
